@@ -126,8 +126,8 @@ TextureImporter:
       name: AdminButton
       rect:
         serializedVersion: 2
-        x: 766
-        y: 698
+        x: 207
+        y: 367
         width: 98
         height: 105
       alignment: 0
@@ -147,8 +147,8 @@ TextureImporter:
       name: AlertButton
       rect:
         serializedVersion: 2
-        x: 329
-        y: 588
+        x: 1
+        y: 557
         width: 104
         height: 110
       alignment: 0
@@ -168,8 +168,8 @@ TextureImporter:
       name: AmbushButton
       rect:
         serializedVersion: 2
-        x: 1
-        y: 612
+        x: 786
+        y: 845
         width: 106
         height: 104
       alignment: 0
@@ -210,8 +210,8 @@ TextureImporter:
       name: BarricadeButton
       rect:
         serializedVersion: 2
-        x: 333
-        y: 700
+        x: 111
+        y: 726
         width: 106
         height: 112
       alignment: 0
@@ -232,7 +232,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1
-        y: 378
+        y: 323
         width: 98
         height: 130
       alignment: 9
@@ -336,8 +336,8 @@ TextureImporter:
       name: BlackmailButton
       rect:
         serializedVersion: 2
-        x: 790
-        y: 1030
+        x: 562
+        y: 847
         width: 107
         height: 114
       alignment: 0
@@ -357,8 +357,8 @@ TextureImporter:
       name: BlessButton
       rect:
         serializedVersion: 2
-        x: 219
-        y: 573
+        x: 215
+        y: 570
         width: 104
         height: 102
       alignment: 0
@@ -399,8 +399,8 @@ TextureImporter:
       name: BribeButton
       rect:
         serializedVersion: 2
-        x: 1
-        y: 881
+        x: 791
+        y: 1130
         width: 110
         height: 91
       alignment: 0
@@ -420,8 +420,8 @@ TextureImporter:
       name: BroadcastButton
       rect:
         serializedVersion: 2
-        x: 635
-        y: 505
+        x: 883
+        y: 672
         width: 89
         height: 101
       alignment: 9
@@ -441,8 +441,8 @@ TextureImporter:
       name: CamButton
       rect:
         serializedVersion: 2
-        x: 791
-        y: 1146
+        x: 679
+        y: 1082
         width: 110
         height: 75
       alignment: 0
@@ -525,8 +525,8 @@ TextureImporter:
       name: CampaignButton
       rect:
         serializedVersion: 2
-        x: 899
-        y: 955
+        x: 556
+        y: 764
         width: 106
         height: 81
       alignment: 0
@@ -567,8 +567,8 @@ TextureImporter:
       name: CleanButton
       rect:
         serializedVersion: 2
-        x: 455
-        y: 1231
+        x: 567
+        y: 1170
         width: 110
         height: 110
       alignment: 0
@@ -651,8 +651,8 @@ TextureImporter:
       name: ConfessButton
       rect:
         serializedVersion: 2
-        x: 649
-        y: 608
+        x: 101
+        y: 278
         width: 97
         height: 122
       alignment: 9
@@ -672,8 +672,8 @@ TextureImporter:
       name: ControlButton
       rect:
         serializedVersion: 2
-        x: 221
-        y: 677
+        x: 1
+        y: 669
         width: 106
         height: 110
       alignment: 0
@@ -756,8 +756,8 @@ TextureImporter:
       name: DeployButton
       rect:
         serializedVersion: 2
-        x: 225
-        y: 968
+        x: 113
+        y: 932
         width: 110
         height: 106
       alignment: 0
@@ -819,8 +819,8 @@ TextureImporter:
       name: DouseButton
       rect:
         serializedVersion: 2
-        x: 198
-        y: 262
+        x: 404
+        y: 341
         width: 81
         height: 105
       alignment: 9
@@ -903,8 +903,8 @@ TextureImporter:
       name: ExamineButton
       rect:
         serializedVersion: 2
-        x: 671
-        y: 819
+        x: 332
+        y: 665
         width: 105
         height: 109
       alignment: 0
@@ -924,8 +924,8 @@ TextureImporter:
       name: ExeTormentButton
       rect:
         serializedVersion: 2
-        x: 96
-        y: 224
+        x: 295
+        y: 247
         width: 71
         height: 97
       alignment: 0
@@ -987,8 +987,8 @@ TextureImporter:
       name: FlushButton
       rect:
         serializedVersion: 2
-        x: 207
-        y: 369
+        x: 413
+        y: 448
         width: 95
         height: 106
       alignment: 0
@@ -1092,8 +1092,8 @@ TextureImporter:
       name: GazeButton
       rect:
         serializedVersion: 2
-        x: 899
-        y: 1038
+        x: 671
+        y: 831
         width: 106
         height: 97
       alignment: 0
@@ -1113,8 +1113,8 @@ TextureImporter:
       name: GlitchKillButton
       rect:
         serializedVersion: 2
-        x: 567
-        y: 1170
+        x: 455
+        y: 1118
         width: 110
         height: 110
       alignment: 0
@@ -1176,8 +1176,8 @@ TextureImporter:
       name: HackButton
       rect:
         serializedVersion: 2
-        x: 225
-        y: 874
+        x: 451
+        y: 912
         width: 109
         height: 92
       alignment: 0
@@ -1197,8 +1197,8 @@ TextureImporter:
       name: HerbConfuseButton
       rect:
         serializedVersion: 2
-        x: 562
-        y: 835
+        x: 335
+        y: 776
         width: 107
         height: 110
       alignment: 0
@@ -1218,8 +1218,8 @@ TextureImporter:
       name: HerbExposeButton
       rect:
         serializedVersion: 2
-        x: 536
-        y: 522
+        x: 1
+        y: 209
         width: 97
         height: 112
       alignment: 0
@@ -1239,8 +1239,8 @@ TextureImporter:
       name: HerbProtectButton
       rect:
         serializedVersion: 2
-        x: 1
-        y: 260
+        x: 200
+        y: 249
         width: 93
         height: 116
       alignment: 0
@@ -1260,8 +1260,8 @@ TextureImporter:
       name: HexBombButton
       rect:
         serializedVersion: 2
-        x: 111
-        y: 634
+        x: 900
+        y: 881
         width: 106
         height: 110
       alignment: 0
@@ -1281,8 +1281,8 @@ TextureImporter:
       name: HexButton
       rect:
         serializedVersion: 2
-        x: 892
-        y: 849
+        x: 894
+        y: 775
         width: 102
         height: 104
       alignment: 0
@@ -1302,8 +1302,8 @@ TextureImporter:
       name: HunterKillButton
       rect:
         serializedVersion: 2
-        x: 455
-        y: 1119
+        x: 341
+        y: 1110
         width: 110
         height: 110
       alignment: 0
@@ -1323,8 +1323,8 @@ TextureImporter:
       name: HypnotiseButton
       rect:
         serializedVersion: 2
-        x: 435
-        y: 568
+        x: 439
+        y: 556
         width: 99
         height: 116
       alignment: 0
@@ -1386,8 +1386,8 @@ TextureImporter:
       name: InquireButton
       rect:
         serializedVersion: 2
-        x: 441
-        y: 686
+        x: 109
+        y: 609
         width: 104
         height: 115
       alignment: 9
@@ -1407,8 +1407,8 @@ TextureImporter:
       name: InquisKillButton
       rect:
         serializedVersion: 2
-        x: 341
-        y: 1110
+        x: 227
+        y: 1076
         width: 110
         height: 110
       alignment: 0
@@ -1450,7 +1450,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1
-        y: 510
+        y: 455
         width: 103
         height: 100
       alignment: 0
@@ -1471,7 +1471,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 106
-        y: 427
+        y: 402
         width: 99
         height: 90
       alignment: 0
@@ -1491,8 +1491,8 @@ TextureImporter:
       name: JesterHauntButton
       rect:
         serializedVersion: 2
-        x: 337
-        y: 906
+        x: 565
+        y: 963
         width: 109
         height: 93
       alignment: 0
@@ -1554,8 +1554,8 @@ TextureImporter:
       name: JuggKillButton
       rect:
         serializedVersion: 2
-        x: 227
-        y: 1076
+        x: 113
+        y: 1040
         width: 110
         height: 110
       alignment: 0
@@ -1596,8 +1596,8 @@ TextureImporter:
       name: KillButton
       rect:
         serializedVersion: 2
-        x: 113
-        y: 1040
+        x: 1
+        y: 972
         width: 110
         height: 110
       alignment: 0
@@ -1638,8 +1638,8 @@ TextureImporter:
       name: MagicMirrorButton
       rect:
         serializedVersion: 2
-        x: 524
-        y: 405
+        x: 751
+        y: 625
         width: 87
         height: 115
       alignment: 0
@@ -1680,8 +1680,8 @@ TextureImporter:
       name: MediateButton
       rect:
         serializedVersion: 2
-        x: 1
-        y: 786
+        x: 225
+        y: 872
         width: 108
         height: 93
       alignment: 0
@@ -1722,8 +1722,8 @@ TextureImporter:
       name: MedusaPetrifyButton
       rect:
         serializedVersion: 2
-        x: 325
-        y: 483
+        x: 321
+        y: 560
         width: 99
         height: 103
       alignment: 0
@@ -1890,8 +1890,8 @@ TextureImporter:
       name: OfficerLoadButton
       rect:
         serializedVersion: 2
-        x: 339
-        y: 1001
+        x: 225
+        y: 967
         width: 110
         height: 107
       alignment: 0
@@ -1911,8 +1911,8 @@ TextureImporter:
       name: OfficerShootButton
       rect:
         serializedVersion: 2
-        x: 1
-        y: 974
+        x: 679
+        y: 1159
         width: 110
         height: 110
       alignment: 0
@@ -1953,8 +1953,8 @@ TextureImporter:
       name: OverclockerOverButton
       rect:
         serializedVersion: 2
-        x: 866
-        y: 651
+        x: 100
+        y: 190
         width: 91
         height: 86
       alignment: 9
@@ -1974,8 +1974,8 @@ TextureImporter:
       name: OverclockerUnderButton
       rect:
         serializedVersion: 2
-        x: 214
-        y: 477
+        x: 212
+        y: 474
         width: 99
         height: 94
       alignment: 0
@@ -2016,8 +2016,8 @@ TextureImporter:
       name: PestKillButton
       rect:
         serializedVersion: 2
-        x: 679
-        y: 1159
+        x: 567
+        y: 1058
         width: 110
         height: 110
       alignment: 0
@@ -2100,8 +2100,8 @@ TextureImporter:
       name: PoisonButton
       rect:
         serializedVersion: 2
-        x: 412
-        y: 342
+        x: 637
+        y: 518
         width: 84
         height: 107
       alignment: 9
@@ -2121,8 +2121,8 @@ TextureImporter:
       name: PoisonedButton
       rect:
         serializedVersion: 2
-        x: 304
-        y: 263
+        x: 510
+        y: 444
         width: 84
         height: 107
       alignment: 9
@@ -2142,8 +2142,8 @@ TextureImporter:
       name: ProtectButton
       rect:
         serializedVersion: 2
-        x: 679
-        y: 1046
+        x: 903
+        y: 1071
         width: 109
         height: 111
       alignment: 0
@@ -2163,8 +2163,8 @@ TextureImporter:
       name: PursueButton
       rect:
         serializedVersion: 2
-        x: 113
-        y: 824
+        x: 337
+        y: 888
         width: 108
         height: 108
       alignment: 0
@@ -2205,8 +2205,8 @@ TextureImporter:
       name: ReapButton
       rect:
         serializedVersion: 2
-        x: 565
-        y: 947
+        x: 791
+        y: 1019
         width: 109
         height: 109
       alignment: 0
@@ -2247,8 +2247,8 @@ TextureImporter:
       name: RecallButton
       rect:
         serializedVersion: 2
-        x: 315
-        y: 372
+        x: 540
+        y: 553
         width: 95
         height: 109
       alignment: 9
@@ -2268,8 +2268,8 @@ TextureImporter:
       name: RememberButton
       rect:
         serializedVersion: 2
-        x: 451
-        y: 902
+        x: 679
+        y: 977
         width: 109
         height: 103
       alignment: 0
@@ -2331,8 +2331,8 @@ TextureImporter:
       name: RewindingButton
       rect:
         serializedVersion: 2
-        x: 785
-        y: 908
+        x: 444
+        y: 674
         width: 105
         height: 120
       alignment: 0
@@ -2352,8 +2352,8 @@ TextureImporter:
       name: SampleButton
       rect:
         serializedVersion: 2
-        x: 446
-        y: 803
+        x: 223
+        y: 773
         width: 107
         height: 97
       alignment: 0
@@ -2373,8 +2373,8 @@ TextureImporter:
       name: SeerButton
       rect:
         serializedVersion: 2
-        x: 555
-        y: 736
+        x: 219
+        y: 674
         width: 105
         height: 97
       alignment: 0
@@ -2394,8 +2394,8 @@ TextureImporter:
       name: ServeBurgerButton
       rect:
         serializedVersion: 2
-        x: 336
-        y: 814
+        x: 113
+        y: 840
         width: 108
         height: 90
       alignment: 0
@@ -2415,8 +2415,8 @@ TextureImporter:
       name: ServeCakeButton
       rect:
         serializedVersion: 2
-        x: 223
-        y: 789
+        x: 1
+        y: 781
         width: 108
         height: 83
       alignment: 9
@@ -2436,8 +2436,8 @@ TextureImporter:
       name: ServeEmptyButton
       rect:
         serializedVersion: 2
-        x: 903
-        y: 1137
+        x: 676
+        y: 930
         width: 108
         height: 45
       alignment: 2
@@ -2457,8 +2457,8 @@ TextureImporter:
       name: ServeSalmonButton
       rect:
         serializedVersion: 2
-        x: 1
-        y: 718
+        x: 790
+        y: 951
         width: 108
         height: 66
       alignment: 9
@@ -2478,8 +2478,8 @@ TextureImporter:
       name: ServeTurkeyButton
       rect:
         serializedVersion: 2
-        x: 111
-        y: 746
+        x: 902
+        y: 993
         width: 108
         height: 76
       alignment: 9
@@ -2499,8 +2499,8 @@ TextureImporter:
       name: SheriffShootButton
       rect:
         serializedVersion: 2
-        x: 567
-        y: 1058
+        x: 453
+        y: 1006
         width: 110
         height: 110
       alignment: 0
@@ -2541,8 +2541,8 @@ TextureImporter:
       name: StalkButton
       rect:
         serializedVersion: 2
-        x: 676
-        y: 930
+        x: 447
+        y: 796
         width: 107
         height: 114
       alignment: 0
@@ -2583,8 +2583,8 @@ TextureImporter:
       name: TrackButton
       rect:
         serializedVersion: 2
-        x: 1
-        y: 1086
+        x: 455
+        y: 1230
         width: 110
         height: 111
       alignment: 0
@@ -2625,8 +2625,8 @@ TextureImporter:
       name: TransportButton
       rect:
         serializedVersion: 2
-        x: 113
-        y: 934
+        x: 1
+        y: 866
         width: 110
         height: 104
       alignment: 0
@@ -2646,8 +2646,8 @@ TextureImporter:
       name: TrapButton
       rect:
         serializedVersion: 2
-        x: 662
-        y: 732
+        x: 664
+        y: 744
         width: 102
         height: 85
       alignment: 9
@@ -2667,8 +2667,8 @@ TextureImporter:
       name: UnleashButton
       rect:
         serializedVersion: 2
-        x: 109
-        y: 519
+        x: 107
+        y: 494
         width: 103
         height: 113
       alignment: 0
@@ -2751,8 +2751,8 @@ TextureImporter:
       name: VestButton
       rect:
         serializedVersion: 2
-        x: 882
-        y: 739
+        x: 313
+        y: 450
         width: 98
         height: 108
       alignment: 0
@@ -2793,8 +2793,8 @@ TextureImporter:
       name: WatchButton
       rect:
         serializedVersion: 2
-        x: 101
-        y: 323
+        x: 307
+        y: 346
         width: 95
         height: 102
       alignment: 0
@@ -2814,8 +2814,8 @@ TextureImporter:
       name: WinePoisonButton
       rect:
         serializedVersion: 2
-        x: 426
-        y: 451
+        x: 653
+        y: 627
         width: 96
         height: 115
       alignment: 9
@@ -2835,8 +2835,8 @@ TextureImporter:
       name: WineRoleblockButton
       rect:
         serializedVersion: 2
-        x: 1
-        y: 146
+        x: 193
+        y: 135
         width: 70
         height: 112
       alignment: 9
@@ -2856,8 +2856,8 @@ TextureImporter:
       name: WineSickenButton
       rect:
         serializedVersion: 2
-        x: 748
-        y: 584
+        x: 1
+        y: 95
         width: 90
         height: 112
       alignment: 9
@@ -2877,8 +2877,8 @@ TextureImporter:
       name: WolfKillButton
       rect:
         serializedVersion: 2
-        x: 453
-        y: 1007
+        x: 339
+        y: 998
         width: 110
         height: 110
       alignment: 0
@@ -2940,8 +2940,8 @@ TextureImporter:
       name: MassHysteriaSprite
       rect:
         serializedVersion: 2
-        x: 547
-        y: 636
+        x: 551
+        y: 664
         width: 100
         height: 98
       alignment: 0
@@ -2961,8 +2961,8 @@ TextureImporter:
       name: MayorRevealSprite
       rect:
         serializedVersion: 2
-        x: 778
-        y: 805
+        x: 779
+        y: 742
         width: 102
         height: 101
       alignment: 0
@@ -3083,6 +3083,27 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: ParasiteKillButton
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1084
+        width: 110
+        height: 113
+      alignment: 9
+      pivot: {x: 0.5, y: 0.50442475}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 668a173b5acd74d448dfa442d5f3ba6f
+      internalID: -1940010414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
@@ -3191,6 +3212,7 @@ TextureImporter:
       OverclockerOverButton: 2058372580
       OverclockerUnderButton: 705154199
       OvertakeButton: -1208950264
+      ParasiteKillButton: -1940010414
       PestKillButton: -1216421866
       PestVentButton: 426992610
       PhantomSpookButton: -354420502
