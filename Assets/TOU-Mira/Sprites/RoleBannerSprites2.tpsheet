@@ -1,0 +1,23 @@
+#
+# Sprite sheet data for Unity.
+#
+# To import these sprites into your Unity project, download "TexturePackerImporter":
+# https://www.codeandweb.com/texturepacker/unity
+#
+# $TexturePacker:SmartUpdate:ce867f9f041b2e6a7775ec1cf3f0ce1b:19cd87f7c6b36721c727b51bb00cbc32:32f219830031c3de9b0abe69ef2c41f0$
+#
+:format=40300
+:texture=RoleBannerSprites2.png
+:size=1024x1024
+:pivotpoints=enabled
+:borders=disabled
+:alphahandling=ClearTransparentPixels
+
+SheriffBanner;1;791;372;232; 0.5;0.5; 0;0;0;0
+SnitchBanner;375;791;372;232; 0.5;0.5; 0;0;0;0
+SonarBanner;1;557;372;232; 0.5;0.5; 0;0;0;0
+SpectreBanner;375;557;372;232; 0.5;0.5; 0;0;0;0
+SpyBanner;1;323;372;232; 0.5;0.5; 0;0;0;0
+TrapperBanner;1;89;372;232; 0.5;0.5; 0;0;0;0
+UndertakerBanner;375;323;372;232; 0.5;0.5; 0;0;0;0
+WipBanner;375;89;372;232; 0.5;0.5; 0;0;0;0

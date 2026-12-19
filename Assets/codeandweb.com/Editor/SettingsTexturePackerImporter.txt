@@ -5,7 +5,8 @@ tpsheetFileNames:
 - Assets/TOU-Mira/Sprites/CustomPets/BlackMinipostor/BlackMinipostor.tpsheet
 - Assets/TOU-Mira/Sprites/MeetingAbilitySprites.tpsheet
 - Assets/TOU-Mira/Sprites/MeetingKillAnimations/Melt/DeathMeetingMelt.tpsheet
-- Assets/TOU-Mira/Sprites/RoleBannerSprites.tpsheet
+- Assets/TOU-Mira/Sprites/RoleBannerSprites1.tpsheet
+- Assets/TOU-Mira/Sprites/RoleBannerSprites2.tpsheet
 - Assets/TOU-Mira/Sprites/RoleVisuals/AmbusherKillOverlay.tpsheet
 - Assets/TOU-Mira/Sprites/RoleVisuals/Deputy/Deputy_Kill_Intro-Body.tpsheet
 - Assets/TOU-Mira/Sprites/RoleVisuals/Deputy/Deputy_Kill_Intro-Hand.tpsheet
@@ -18,6 +19,12 @@ tpsheetFileNames:
 - Assets/TOU-Mira/Sprites/RoleVisuals/Prosecutor/ProsGavelFront.tpsheet
 - Assets/TOU-Mira/Sprites/RoleVisuals/Prosecutor/ProsGavelHammer.tpsheet
 - Assets/TOU-Mira/Sprites/RoleVisuals/Prosecutor/ProsPointHand.tpsheet
+- Assets/TOU-Mira/Sprites/RoleVisuals/SoulCollector/CollectHands.tpsheet
+- Assets/TOU-Mira/Sprites/RoleVisuals/SoulCollector/CollectLantern.tpsheet
+- Assets/TOU-Mira/Sprites/RoleVisuals/SoulCollector/LooseSoul1.tpsheet
+- Assets/TOU-Mira/Sprites/RoleVisuals/SoulCollector/LooseSoul2.tpsheet
+- Assets/TOU-Mira/Sprites/RoleVisuals/SoulCollector/ReapHands.tpsheet
+- Assets/TOU-Mira/Sprites/RoleVisuals/SoulCollector/ReapScythe.tpsheet
 - Assets/TOU-Mira/Sprites/RoleVisuals/Warlock/WarlockKillButton.tpsheet
 - Assets/TOU-Mira/Sprites/RoleVisuals/Wraith/WraithHands.tpsheet
 - Assets/TOU-Mira/Sprites/RoleVisuals/Wraith/WraithScareHands.tpsheet
@@ -30,7 +37,8 @@ textureFileNames:
 - Assets/TOU-Mira/Sprites/CustomPets/BlackMinipostor/BlackMinipostor.png
 - Assets/TOU-Mira/Sprites/MeetingAbilitySprites.png
 - Assets/TOU-Mira/Sprites/MeetingKillAnimations/Melt/DeathMeetingMelt.png
-- Assets/TOU-Mira/Sprites/RoleBannerSprites.png
+- Assets/TOU-Mira/Sprites/RoleBannerSprites1.png
+- Assets/TOU-Mira/Sprites/RoleBannerSprites2.png
 - Assets/TOU-Mira/Sprites/RoleVisuals/AmbusherKillOverlay.png
 - Assets/TOU-Mira/Sprites/RoleVisuals/Deputy/Deputy_Kill_Intro-Body.png
 - Assets/TOU-Mira/Sprites/RoleVisuals/Deputy/Deputy_Kill_Intro-Hand.png
@@ -43,6 +51,12 @@ textureFileNames:
 - Assets/TOU-Mira/Sprites/RoleVisuals/Prosecutor/ProsGavelFront.png
 - Assets/TOU-Mira/Sprites/RoleVisuals/Prosecutor/ProsGavelHammer.png
 - Assets/TOU-Mira/Sprites/RoleVisuals/Prosecutor/ProsPointHand.png
+- Assets/TOU-Mira/Sprites/RoleVisuals/SoulCollector/CollectHands.png
+- Assets/TOU-Mira/Sprites/RoleVisuals/SoulCollector/CollectLantern.png
+- Assets/TOU-Mira/Sprites/RoleVisuals/SoulCollector/LooseSoul1.png
+- Assets/TOU-Mira/Sprites/RoleVisuals/SoulCollector/LooseSoul2.png
+- Assets/TOU-Mira/Sprites/RoleVisuals/SoulCollector/ReapHands.png
+- Assets/TOU-Mira/Sprites/RoleVisuals/SoulCollector/ReapScythe.png
 - Assets/TOU-Mira/Sprites/RoleVisuals/Warlock/WarlockKillButton.png
 - Assets/TOU-Mira/Sprites/RoleVisuals/Wraith/WraithHands.png
 - Assets/TOU-Mira/Sprites/RoleVisuals/Wraith/WraithScareHands.png
@@ -51,6 +65,13 @@ textureFileNames:
 - Assets/TOU-Mira/Sprites/UiSprites.png
 normalmapFileNames:
 - Assets/codeandweb.com/Example/SpriteSheet/sprites_n.png
+- 
+- 
+- 
+- 
+- 
+- 
+- 
 - 
 - 
 - 

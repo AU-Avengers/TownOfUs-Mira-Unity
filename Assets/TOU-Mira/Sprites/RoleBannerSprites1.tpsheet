@@ -1,0 +1,55 @@
+#
+# Sprite sheet data for Unity.
+#
+# To import these sprites into your Unity project, download "TexturePackerImporter":
+# https://www.codeandweb.com/texturepacker/unity
+#
+# $TexturePacker:SmartUpdate:ce867f9f041b2e6a7775ec1cf3f0ce1b:19cd87f7c6b36721c727b51bb00cbc32:32f219830031c3de9b0abe69ef2c41f0$
+#
+:format=40300
+:texture=RoleBannerSprites1.png
+:size=2048x2048
+:pivotpoints=enabled
+:borders=disabled
+:alphahandling=ClearTransparentPixels
+
+AltruistBanner;1;1815;372;232; 0.5;0.5; 0;0;0;0
+AmbassadorBanner;375;1815;372;232; 0.5;0.5; 0;0;0;0
+AmbusherBanner;749;1815;372;232; 0.5;0.5; 0;0;0;0
+AmnesiacBanner;1123;1815;372;232; 0.5;0.5; 0;0;0;0
+ArsonistBanner;1497;1815;372;232; 0.5;0.5; 0;0;0;0
+AurialBanner;1;1581;372;232; 0.5;0.5; 0;0;0;0
+BarkeeperBanner;375;1581;372;232; 0.5;0.5; 0;0;0;0
+BlackmailerBanner;749;1581;372;232; 0.5;0.5; 0;0;0;0
+BomberBanner;1123;1581;372;232; 0.5;0.5; 0;0;0;0
+BootleggerBanner;1497;1581;372;232; 0.5;0.5; 0;0;0;0
+ChefBanner;1;1347;372;232; 0.5;0.5; 0;0;0;0
+ClericBanner;1;1113;372;232; 0.5;0.5; 0;0;0;0
+CrewmateBanner;1;879;372;232; 0.5;0.5; 0;0;0;0
+DeputyBanner;1;645;372;232; 0.5;0.5; 0;0;0;0
+DoomsayerBanner;1;411;372;232; 0.5;0.5; 0;0;0;0
+EclipsalBanner;1;177;372;232; 0.5;0.5; 0;0;0;0
+EngineerBanner;375;1347;372;232; 0.5;0.5; 0;0;0;0
+EscapistBanner;749;1347;372;232; 0.5;0.5; 0;0;0;0
+ExecutionerBanner;1123;1347;372;232; 0.5;0.5; 0;0;0;0
+FairyBanner;1497;1347;372;232; 0.5;0.5; 0;0;0;0
+ForensicBanner;375;1113;372;232; 0.5;0.5; 0;0;0;0
+GlitchBanner;375;879;372;232; 0.5;0.5; 0;0;0;0
+GrenadierBanner;375;645;372;232; 0.5;0.5; 0;0;0;0
+HaunterBanner;375;411;372;232; 0.5;0.5; 0;0;0;0
+HerbalistBanner;375;177;372;232; 0.5;0.5; 0;0;0;0
+HunterBanner;749;1113;372;232; 0.5;0.5; 0;0;0;0
+HypnotistBanner;1123;1113;372;232; 0.5;0.5; 0;0;0;0
+ImitatorBanner;1497;1113;372;232; 0.5;0.5; 0;0;0;0
+ImpostorBanner;749;879;372;232; 0.5;0.5; 0;0;0;0
+InvestigatorBanner;1123;879;372;232; 0.5;0.5; 0;0;0;0
+JesterBanner;1497;879;372;232; 0.5;0.5; 0;0;0;0
+LookoutBanner;749;645;372;232; 0.5;0.5; 0;0;0;0
+MedicBanner;749;411;372;232; 0.5;0.5; 0;0;0;0
+MediumBanner;749;177;372;232; 0.5;0.5; 0;0;0;0
+MinerBanner;1123;645;372;232; 0.5;0.5; 0;0;0;0
+MysticBanner;1497;645;372;232; 0.5;0.5; 0;0;0;0
+NeutralBanner;1123;411;372;232; 0.5;0.5; 0;0;0;0
+ProsecutorBanner;1123;177;372;232; 0.5;0.5; 0;0;0;0
+SeerBanner;1497;411;372;232; 0.5;0.5; 0;0;0;0
+SentryBanner;1497;177;372;232; 0.5;0.5; 0;0;0;0

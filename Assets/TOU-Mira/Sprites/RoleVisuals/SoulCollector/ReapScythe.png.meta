@@ -1,0 +1,382 @@
+fileFormatVersion: 2
+guid: 14465efa908820f45afea5b9a064e967
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Reap Animation_20261208173910
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 448
+        width: 278
+        height: 231
+      alignment: 9
+      pivot: {x: 0.43165466, y: 0.31601733}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c3ba173cea2416429823088c03d3c05
+      internalID: 1069489353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reap Animation_20261208173912
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 154
+        width: 287
+        height: 222
+      alignment: 9
+      pivot: {x: 0.43554008, y: 0.27477476}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98b49d23dcbff1547b920ae7dd8c30eb
+      internalID: 125351550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reap Animation_20261208173913
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 898
+        width: 295
+        height: 272
+      alignment: 9
+      pivot: {x: 0.3220339, y: 0.24632353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7c70c5ed756313479854d3db108e0cd
+      internalID: 981836402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reap Animation_20261208173915
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1487
+        width: 344
+        height: 302
+      alignment: 9
+      pivot: {x: 0.21802326, y: 0.38410595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb115ef888675b1459a5483264e71d00
+      internalID: 1334198763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reap Animation_20261208173917
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1700
+        width: 310
+        height: 347
+      alignment: 9
+      pivot: {x: 0.038709678, y: 0.46974063}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54537d5149cddd345bc0c1d551d0f09c
+      internalID: -155934655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reap Animation_20261208173919
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1252
+        width: 290
+        height: 343
+      alignment: 9
+      pivot: {x: 0.0068965517, y: 0.48979592}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6049792c9d5ded148bbe381b175ed90b
+      internalID: -1413694074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reap Animation_20261208173921
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 1118
+        width: 265
+        height: 347
+      alignment: 9
+      pivot: {x: -0.02264151, y: 0.4985591}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be9c9ee96b4cfff47be5945de683db58
+      internalID: 598477028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reap Animation_20261208173923
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 840
+        width: 246
+        height: 289
+      alignment: 9
+      pivot: {x: 0.044715445, y: 0.31487888}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be3949e10c215124abc69b2ac72aa5c7
+      internalID: -211201287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reap Animation_20261208173925
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 516
+        width: 269
+        height: 239
+      alignment: 9
+      pivot: {x: 0.39033458, y: 0.31380752}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96695212511bd974bb0a18df76b7765c
+      internalID: -919980072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reap Animation_20261208173927
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 674
+        width: 275
+        height: 234
+      alignment: 9
+      pivot: {x: 0.43272728, y: 0.32051283}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d379cb6386d8ab4bbb7380567275c18
+      internalID: 570225775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reap Animation_20261208173929
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 297
+        width: 278
+        height: 231
+      alignment: 9
+      pivot: {x: 0.43165466, y: 0.31601733}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0dc74381eabad34aafcfd398806671e
+      internalID: 1233643780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 479ed248104abd24aadd09a30e525ef8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Reap Animation_20261208173910: 1069489353
+      Reap Animation_20261208173912: 125351550
+      Reap Animation_20261208173913: 981836402
+      Reap Animation_20261208173915: 1334198763
+      Reap Animation_20261208173917: -155934655
+      Reap Animation_20261208173919: -1413694074
+      Reap Animation_20261208173921: 598477028
+      Reap Animation_20261208173923: -211201287
+      Reap Animation_20261208173925: -919980072
+      Reap Animation_20261208173927: 570225775
+      Reap Animation_20261208173929: 1233643780
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: fa4a760c99ae1934db83fe987bf4332c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Collect Animation_20261209020127
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 2046
+        width: 1
+        height: 1
+      alignment: 9
+      pivot: {x: 300, y: -299}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e45239d470c67847ae4aa3cd6ab2d91
+      internalID: 1516257047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020209
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 1750
+        width: 93
+        height: 97
+      alignment: 9
+      pivot: {x: 1.0430107, y: 0.77319586}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbed20c8144f5984ca67490c6b46c4a3
+      internalID: 1877685618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020211
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 682
+        width: 99
+        height: 125
+      alignment: 9
+      pivot: {x: 1.3939394, y: 0.76}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce03a8d753ad78b4ca94af23970dca9a
+      internalID: 589141436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020213
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 828
+        width: 106
+        height: 157
+      alignment: 9
+      pivot: {x: 1.7924528, y: 0.6624204}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47eac42ebe4101f448d9e8c7f2833b7b
+      internalID: -1502124620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020215
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 963
+        width: 107
+        height: 159
+      alignment: 9
+      pivot: {x: 1.7757009, y: 0.6415094}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be33a2b5471732c4fa8d4357cc8ca95f
+      internalID: 1563628668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020217
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 1366
+        width: 137
+        height: 165
+      alignment: 9
+      pivot: {x: 1.5255475, y: 0.5939394}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fac540c7943899e4c892f6d4e6f0b0e0
+      internalID: 1276277432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020219
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1135
+        width: 156
+        height: 125
+      alignment: 9
+      pivot: {x: 1.4807693, y: 0.232}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 046ed24ab760aec48af4633cf6d2f490
+      internalID: -1232621820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020221
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1248
+        width: 137
+        height: 153
+      alignment: 9
+      pivot: {x: 1.4525547, y: 0.38562092}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78513450f1a0f684d810446421e94267
+      internalID: 57601079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020223
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1672
+        width: 107
+        height: 170
+      alignment: 9
+      pivot: {x: 1.1682243, y: 0.41764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6566c6242e8bfdd4aabada3c0d9c8971
+      internalID: -74729922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020225
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1844
+        width: 367
+        height: 203
+      alignment: 9
+      pivot: {x: 0.6702997, y: 0.36453202}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd3c7165ee66a1b41a3820914944f65b
+      internalID: -1987142324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020227
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 1567
+        width: 247
+        height: 278
+      alignment: 9
+      pivot: {x: 0.6963563, y: 0.44244605}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09fb6446b95456449abb46605d1292cb
+      internalID: 1870300667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020229
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1394
+        width: 171
+        height: 215
+      alignment: 9
+      pivot: {x: 0.8479532, y: 0.5116279}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3832e6adfcbe5dd48976b0dcf8e421e4
+      internalID: 642688415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020231
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 1437
+        width: 123
+        height: 191
+      alignment: 9
+      pivot: {x: 0.9512195, y: 0.40837696}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 052bd817c7786f04a835cfb91c53f477
+      internalID: -526053953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020233
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1120
+        width: 110
+        height: 165
+      alignment: 9
+      pivot: {x: 0.9727273, y: 0.33333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eae9c24f95d768e4a9f6561117e7a59a
+      internalID: 1201113204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020236
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 863
+        width: 105
+        height: 162
+      alignment: 9
+      pivot: {x: 1, y: 0.3148148}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbe00f37b9688864480562ffc9be49a0
+      internalID: -69677876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020238
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 808
+        width: 105
+        height: 153
+      alignment: 9
+      pivot: {x: 0.9714286, y: 0.33333334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81cb6f9c09300c04f9fa536b3b1b4b2d
+      internalID: 1181770008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020240
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1019
+        width: 104
+        height: 171
+      alignment: 9
+      pivot: {x: 0.99038464, y: 0.33918127}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a6e905f0b5975c4da64ae3cf3395e82
+      internalID: -1846850726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020242
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1180
+        width: 117
+        height: 167
+      alignment: 9
+      pivot: {x: 0.974359, y: 0.38323355}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 899632705829e314e96a05d808cd064a
+      internalID: 1172225115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020243
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 1274
+        width: 130
+        height: 169
+      alignment: 9
+      pivot: {x: 0.9, y: 0.3846154}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0396cc885cbc6cd48bc20d2cbfbf1582
+      internalID: -393492978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020245
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 983
+        width: 110
+        height: 158
+      alignment: 9
+      pivot: {x: 1.2454545, y: 0.46835443}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88585ea2f1662934399ba0b181c3d76e
+      internalID: -543613792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020247
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 698
+        width: 92
+        height: 139
+      alignment: 9
+      pivot: {x: 1.4565217, y: 0.5539568}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a736169eb7f84fb43b3426818b3cd2a8
+      internalID: 1016640886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Collect Animation_20261209020249
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 731
+        width: 100
+        height: 132
+      alignment: 9
+      pivot: {x: 1.34, y: 0.6363636}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf8dab58a04a9244c8132a4f28a80328
+      internalID: 2057578264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5d8d6d3c8b2aa5749b8a388e58703dab
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Collect Animation_20261209020127: 1516257047
+      Collect Animation_20261209020209: 1877685618
+      Collect Animation_20261209020211: 589141436
+      Collect Animation_20261209020213: -1502124620
+      Collect Animation_20261209020215: 1563628668
+      Collect Animation_20261209020217: 1276277432
+      Collect Animation_20261209020219: -1232621820
+      Collect Animation_20261209020221: 57601079
+      Collect Animation_20261209020223: -74729922
+      Collect Animation_20261209020225: -1987142324
+      Collect Animation_20261209020227: 1870300667
+      Collect Animation_20261209020229: 642688415
+      Collect Animation_20261209020231: -526053953
+      Collect Animation_20261209020233: 1201113204
+      Collect Animation_20261209020236: -69677876
+      Collect Animation_20261209020238: 1181770008
+      Collect Animation_20261209020240: -1846850726
+      Collect Animation_20261209020242: 1172225115
+      Collect Animation_20261209020243: -393492978
+      Collect Animation_20261209020245: -543613792
+      Collect Animation_20261209020247: 1016640886
+      Collect Animation_20261209020249: 2057578264
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
